@@ -125,11 +125,12 @@
             .themes-section { margin-top: 50px; padding-top: 35px; }
         }
     </style>
-</head>
+<style id="research-project-layout">
+.container{max-width:1200px}.research-card{margin-bottom:20px}.card-summary{padding:28px 32px;gap:0}.research-content{min-width:0}.research-content h3{margin-top:0}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch;margin:24px 0 36px}.project-card{min-width:0;background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.05);display:flex;flex-direction:column;border:1px solid #E2F1FA;scroll-margin-top:100px}.project-media{aspect-ratio:16/9;background:#E2F1FA;position:relative;overflow:hidden}.project-image-button{display:block;border:0;padding:0;width:100%;height:100%;background:none;cursor:zoom-in;position:relative}.project-image-button img{width:100%;height:100%;object-fit:contain;display:block}.image-enlarge{position:absolute;right:10px;bottom:10px;background:#fff;color:var(--accent-gold);font-size:.78rem;padding:5px 9px;border-radius:5px}.project-placeholder{display:none;height:100%;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--accent-gold);font-weight:600;font-size:.84rem}.project-media.image-missing .project-placeholder{display:flex}.project-image-button[hidden]{display:none}.project-body{padding:24px;display:flex;flex-direction:column;flex:1;gap:10px}.project-body h3{font-size:1.24rem;color:var(--text-color);margin:0;line-height:1.35}.project-body p{margin:0;line-height:1.65;color:var(--text-color)}.project-status{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--accent-gold)}.project-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:8px}.project-tags span{background:#E2F1FA;color:var(--text-color);padding:4px 9px;border-radius:999px;font-size:.75rem}.project-link{color:var(--accent-gold);font-weight:700;text-decoration:none}.project-lightbox{padding:36px 12px 12px;border:0;border-radius:12px;background:#fff;max-width:94vw;max-height:94vh}.project-lightbox::backdrop{background:rgba(0,0,0,.75)}.project-lightbox img{max-height:80vh;max-width:88vw;object-fit:contain;display:block}.lightbox-close{position:absolute;right:8px;top:0;font-size:28px;background:none;border:0;cursor:pointer;color:var(--text-color)}.research-lab-note{font-size:.85rem;color:var(--text-color);margin-bottom:24px}.section-intro a{color:var(--accent-gold);font-weight:600}@media(max-width:740px){.project-grid{grid-template-columns:1fr}.project-body{padding:20px}.card-summary{padding:22px}}
+</style></head>
 <body>
     <header>
-        <a href="index.html" class="logo">
-            <span>Clara Lavita</span>
+        <a href="index.html" class="logo"><img src="images/logo.svg" alt="" style="width:36px;height:36px;object-fit:contain;vertical-align:middle"><span>Clara Lavita Angelina</span>
         </a>
         <button class="menu-toggle" aria-label="Toggle navigation" onclick="const n=this.parentElement.querySelector('nav');n.classList.toggle('open');this.classList.toggle('open');">
             <span></span><span></span><span></span>
@@ -144,218 +145,24 @@
         </nav>
     </header>
 
-    <div class="container">
-        <h2 class="section-title">Research Interests</h2>
-        <p class="section-intro">
-            Symmetry-aware deep learning for <strong>biomedical imaging</strong> &mdash; building group-equivariant neural networks for medical image segmentation, classification, and computer-aided diagnosis.
-        </p>
-
-        <!-- THRUST 1: Geometric Deep Learning -->
-        <div class="research-card">
-            <div class="card-summary">
-                <div class="research-img-wrapper"><span class="research-icon">&#129518;</span></div>
-                <div class="research-content">
-                    <h3>Geometric &amp; Group-Equivariant Deep Learning</h3>
-                    <p>Medical images have no canonical orientation &mdash; a tumor or cell looks equally valid rotated by any angle. Standard CNNs must learn each orientation separately, wasting capacity and data. My core research develops <strong>Mod-SE(2)</strong> networks built on the special Euclidean group SE(2), so that rotation and translation symmetry is baked into the architecture rather than learned, yielding more data-efficient and robust models.</p>
-                    <button class="read-more-btn" onclick="toggleDetails(this)">Read More &#10148;</button>
-                </div>
-            </div>
-            <div class="card-details">
-                <div class="details-text">
-                    <p>The <strong>SE(2) group</strong> describes all rotations and translations in the plane. By designing convolutions that are <em>equivariant</em> to this group, the network's response transforms predictably when the input is rotated &mdash; instead of needing thousands of augmented examples to approximate that property.</p>
-                    <p>I have extended this idea into a family of architectures: <strong>Mod-SE(2)</strong> for joint classification and segmentation, <strong>Mod-Seg-SE(2)</strong> specialized for segmentation, <strong>Mod-Cls-SE(2)</strong> for grading tasks with a feedback agent, and <strong>Cell Mod-SE(2)</strong> for multi-class microscopy analysis. Each adapts the equivariant backbone to a different clinical problem.</p>
-                </div>
-                <div class="key-topics">
-                    <h4>Key Topics</h4>
-                    <div class="topic-tags">
-                        <span class="topic-tag">SE(2) Equivariance</span>
-                        <span class="topic-tag">Geometric Deep Learning</span>
-                        <span class="topic-tag">Rotation Symmetry</span>
-                        <span class="topic-tag">Mod-SE(2) Family</span>
-                    </div>
-                </div>
-                <div class="relevant-pubs">
-                    <h4>Relevant Publications</h4>
-                    <ul>
-                        <li>C. L. Angelina, et al., "Mod-SE(2): A Geometric Deep Learning Framework for Brain Tumor Classification and Segmentation in MRI Images," <em>Journal of Biomedical Science</em>, vol. 33, 2026.</li>
-                        <li>C. L. Angelina, et al., "Cell Mod-SE(2): Group Equivariant Deep Learning for Multi-Class Analysis of Phase Contrast Microscopy Images," <em>SPIE</em>, 2026.</li>
-                        <li>C. L. Angelina, S. Vyas, Y. Luo, H. T. Chang, "Alzheimer Severity Classification Using Mod-SE(2) CNN Geometric Deep Learning," <em>Proc. SPIE</em> 13702, 2025.</li>
-                    </ul>
-                    <a href="publications.html" class="pub-link">See Full Publications List &#10148;</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- THRUST 2: Medical Image Segmentation -->
-        <div class="research-card">
-            <div class="card-summary">
-                <div class="research-img-wrapper"><span class="research-icon">&#129504;</span></div>
-                <div class="research-content">
-                    <h3>Medical Image Segmentation</h3>
-                    <p>Delineating exactly where a structure lies &mdash; a brain tumor boundary, individual blood cells &mdash; is foundational to quantitative diagnosis. My research designs symmetry-aware segmentation networks and benchmarks established architectures to understand which design choices matter most for clinical accuracy.</p>
-                    <button class="read-more-btn" onclick="toggleDetails(this)">Read More &#10148;</button>
-                </div>
-            </div>
-            <div class="card-details">
-                <div class="details-text">
-                    <p>For <strong>MRI brain tumor segmentation</strong>, I developed the <strong>Mod-Seg-SE(2)</strong> framework, which exploits rotational symmetry to segment tumor regions more reliably across orientations.</p>
-                    <p>To ground these designs, I also ran a <strong>benchmark study of DeepLabV3+, U-Net++, and Attention U-Net for blood cell segmentation</strong>, comparing how different encoder-decoder strategies handle small, densely packed structures.</p>
-                </div>
-                <div class="key-topics">
-                    <h4>Key Topics</h4>
-                    <div class="topic-tags">
-                        <span class="topic-tag">Brain Tumor Segmentation</span>
-                        <span class="topic-tag">Blood Cell Segmentation</span>
-                        <span class="topic-tag">U-Net / Attention U-Net</span>
-                        <span class="topic-tag">DeepLabV3+</span>
-                    </div>
-                </div>
-                <div class="relevant-pubs">
-                    <h4>Relevant Publications</h4>
-                    <ul>
-                        <li>C. L. Angelina, et al., "Symmetry-Aware Mod-Seg-SE(2) Framework for MRI Brain Tumor Segmentation," <em>SPIE Photonics West</em>, 2026.</li>
-                        <li>C. L. Angelina, A. Rospawan, "A Benchmark Study of DeepLabV3+, U-Net++, and Attention U-Net for Blood Cell Segmentation," <em>Green Intelligent Systems and Applications</em>, vol. 5, 2025.</li>
-                    </ul>
-                    <a href="publications.html" class="pub-link">See Full Publications List &#10148;</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- THRUST 3: Diagnostic Classification -->
-        <div class="research-card">
-            <div class="card-summary">
-                <div class="research-img-wrapper"><span class="research-icon">&#129658;</span></div>
-                <div class="research-content">
-                    <h3>Diagnostic Classification &amp; Grading</h3>
-                    <p>Beyond locating structures, clinicians need a label: which type of lesion, what severity, what grade. My research builds classification and grading models for pancreatic cystic lesions, Alzheimer severity, and endoscopic disease scoring &mdash; often with an emphasis on interpretability and clinical workflow fit.</p>
-                    <button class="read-more-btn" onclick="toggleDetails(this)">Read More &#10148;</button>
-                </div>
-            </div>
-            <div class="card-details">
-                <div class="details-text">
-                    <p>Much of my early work centered on <strong>pancreatic cystic lesions</strong>, progressing from VGG19 and patch-based segmentation through ResNet to hybrid vision transformers, building toward deep-learning-enabled computer-aided diagnosis (CAD).</p>
-                    <p>More recently, the <strong>Mod-Cls-SE(2) network with a feedback agent</strong> targets <strong>Mayo Endoscopic Subscore grading</strong> &mdash; framing disease severity scoring as a structured, feedback-driven task.</p>
-                </div>
-                <div class="key-topics">
-                    <h4>Key Topics</h4>
-                    <div class="topic-tags">
-                        <span class="topic-tag">Pancreatic Cystic Lesions</span>
-                        <span class="topic-tag">Mayo Endoscopic Subscore</span>
-                        <span class="topic-tag">Alzheimer Severity</span>
-                        <span class="topic-tag">Vision Transformers</span>
-                        <span class="topic-tag">CAD Systems</span>
-                    </div>
-                </div>
-                <div class="relevant-pubs">
-                    <h4>Relevant Publications</h4>
-                    <ul>
-                        <li>C. L. Angelina, et al., "Towards Smart Scoring: A Mod-Cls-SE(2) Network with Feedback Agent for Mayo Endoscopic Subscore Grading," <em>SPIE Photonics West</em>, 2026.</li>
-                        <li>C. L. Angelina, C. M. Pan, T. C. Lee, et al., "Classification of Pancreatic Cystic Lesions Using ResNet," <em>Procedia Computer Science</em>, vol. 234, 2024.</li>
-                        <li>T. C. Lee, C. L. Angelina, et al., "Deep-Learning-Enabled CAD in Classification of Pancreatic Cystic Lesions," <em>Diagnostics</em>, vol. 13, 2023.</li>
-                        <li>C. L. Angelina, T. C. Lee, et al., "Computer-Aided Classification of Pancreatic Cystic Types Using VGG19," <em>IEEE ECBIOS</em>, 2021. <span class="badge-small">Best Paper</span></li>
-                    </ul>
-                    <a href="publications.html" class="pub-link">See Full Publications List &#10148;</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- THRUST 4: Biomedical Imaging & AI -->
-        <div class="research-card">
-            <div class="card-summary">
-                <div class="research-img-wrapper"><span class="research-icon">&#128300;</span></div>
-                <div class="research-content">
-                    <h3>Biomedical Imaging &amp; AI for Clinical Support</h3>
-                    <p>Cutting across all my work is a commitment to AI that supports real clinical decisions &mdash; spanning MRI, microscopy, endoscopy, and CT-derived imaging. This thrust focuses on translating modern architectures into computer-aided diagnosis pipelines that clinicians can use and trust.</p>
-                    <button class="read-more-btn" onclick="toggleDetails(this)">Read More &#10148;</button>
-                </div>
-            </div>
-            <div class="card-details">
-                <div class="details-text">
-                    <p>This research connects multiple imaging modalities under one goal: <strong>decision support</strong>. From phase-contrast microscopy and MRI to endoscopic imaging, I study how to adapt vision transformers, CAD frameworks, and equivariant networks to each modality's constraints.</p>
-                    <p>The through-line is practical impact &mdash; methods designed not just for benchmark accuracy but for the workflows in which radiologists, pathologists, and clinicians actually operate.</p>
-                </div>
-                <div class="key-topics">
-                    <h4>Key Topics</h4>
-                    <div class="topic-tags">
-                        <span class="topic-tag">Computer-Aided Diagnosis</span>
-                        <span class="topic-tag">Microscopy Image Analysis</span>
-                        <span class="topic-tag">MRI &amp; Endoscopy</span>
-                        <span class="topic-tag">Clinical Decision Support</span>
-                    </div>
-                </div>
-                <div class="relevant-pubs">
-                    <h4>Relevant Publications</h4>
-                    <ul>
-                        <li>C. L. Angelina, Y. K. Chou, T. C. Lee, et al., "Hybrid Vision Transformer for Classification of Pancreatic Cystic Lesions," <em>IEEE ICCE-Taiwan</em>, 2023.</li>
-                        <li>C. L. Angelina, T. C. Lee, et al., "AI for Diagnosis of Pancreatic Cystic Lesions Using Patch-Based Segmentation," <em>TAAI Conference</em>, 2023.</li>
-                    </ul>
-                    <a href="publications.html" class="pub-link">See Full Publications List &#10148;</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- ====================================== -->
-        <!-- RESEARCH THEMES & METHODS               -->
-        <!-- ====================================== -->
-        <div class="themes-section">
-            <h2 class="section-title">Themes &amp; Methods</h2>
-            <p class="section-intro">
-                The recurring building blocks across my research, from mathematical foundations to clinical applications.
-            </p>
-
-            <div class="themes-grid">
-                <div class="theme-card">
-                    <div class="theme-icon">&#129518;</div>
-                    <div class="theme-name">SE(2) Equivariance</div>
-                    <p class="theme-desc">Architectures that respect rotation and translation symmetry by design.</p>
-                </div>
-                <div class="theme-card">
-                    <div class="theme-icon">&#129504;</div>
-                    <div class="theme-name">Segmentation</div>
-                    <p class="theme-desc">Pixel-level delineation of tumors, cells, and tissue structures.</p>
-                </div>
-                <div class="theme-card">
-                    <div class="theme-icon">&#129658;</div>
-                    <div class="theme-name">Classification &amp; Grading</div>
-                    <p class="theme-desc">Lesion typing, severity scoring, and disease grading.</p>
-                </div>
-                <div class="theme-card">
-                    <div class="theme-icon">&#128301;</div>
-                    <div class="theme-name">Multi-Modality Imaging</div>
-                    <p class="theme-desc">MRI, microscopy, endoscopy, and CT-derived imaging.</p>
-                </div>
-                <div class="theme-card">
-                    <div class="theme-icon">&#129302;</div>
-                    <div class="theme-name">Vision Transformers</div>
-                    <p class="theme-desc">Hybrid attention-based models for medical image analysis.</p>
-                </div>
-                <div class="theme-card">
-                    <div class="theme-icon">&#127973;</div>
-                    <div class="theme-name">Clinical Decision Support</div>
-                    <p class="theme-desc">CAD pipelines built to fit real clinical workflows.</p>
-                </div>
-            </div>
-        </div>
-
-    </div>
-
-    <footer>
+    <main class="container"><h2 class="section-title">Research Interests</h2><p class="section-intro">From geometric deep learning to agentic AI for robust, explainable and clinically relevant medical image analysis. Explore my <a href="#projects">research projects</a>.</p><div class="research-card"><div class="card-summary"><div class="research-content"><h3>Geometric &amp; Group-Equivariant Deep Learning</h3><p>Developing Mod-SE(2) and related architectures that account for rotation and translation in biomedical images, with the aim of improving robustness to acquisition orientation.</p><button class="read-more-btn" type="button" aria-expanded="false" onclick="toggleDetails(this)">Read More &#10148;</button></div></div><div class="card-details"><div class="key-topics"><h4>Key Topics</h4><div class="topic-tags"><span class="topic-tag">SE(2)</span><span class="topic-tag">Group convolution</span><span class="topic-tag">Geometric deep learning</span></div></div><div class="relevant-pubs"><h4>Relevant Publications</h4><a href="https://doi.org/10.1186/s12929-025-01213-y" class="pub-link">Explore related publications &#10148;</a></div></div></div><div class="research-card"><div class="card-summary"><div class="research-content"><h3>Medical Image Analysis &amp; Quantitative Imaging</h3><p>Investigating classification, segmentation, lesion measurement and longitudinal tracking across MRI, CT, endoscopy and microscopy.</p><button class="read-more-btn" type="button" aria-expanded="false" onclick="toggleDetails(this)">Read More &#10148;</button></div></div><div class="card-details"><div class="key-topics"><h4>Key Topics</h4><div class="topic-tags"><span class="topic-tag">MRI</span><span class="topic-tag">CT</span><span class="topic-tag">Segmentation</span><span class="topic-tag">Quantitative imaging</span></div></div><div class="relevant-pubs"><h4>Relevant Publications</h4><a href="publications.html" class="pub-link">Explore related publications &#10148;</a></div></div></div><div class="research-card"><div class="card-summary"><div class="research-content"><h3>Agentic AI &amp; Clinical Decision Support</h3><p>Integrating imaging models, structured clinical information and guideline retrieval with AI agents to explore interpretable, evidence-grounded decision support.</p><button class="read-more-btn" type="button" aria-expanded="false" onclick="toggleDetails(this)">Read More &#10148;</button></div></div><div class="card-details"><div class="key-topics"><h4>Key Topics</h4><div class="topic-tags"><span class="topic-tag">Agentic AI</span><span class="topic-tag">RAG</span><span class="topic-tag">Explainability</span><span class="topic-tag">Clinical decision support</span></div></div><div class="relevant-pubs"><h4>Relevant Publications</h4><a href="publications.html" class="pub-link">Explore related publications &#10148;</a></div></div></div><div class="research-card"><div class="card-summary"><div class="research-content"><h3>Trustworthy &amp; Generalizable AI</h3><p>Studying cross-domain robustness, model agreement, ensemble decisions and reliability to identify limitations and uncertain predictions in medical imaging AI.</p><button class="read-more-btn" type="button" aria-expanded="false" onclick="toggleDetails(this)">Read More &#10148;</button></div></div><div class="card-details"><div class="key-topics"><h4>Key Topics</h4><div class="topic-tags"><span class="topic-tag">Domain shift</span><span class="topic-tag">Model agreement</span><span class="topic-tag">Ensembles</span><span class="topic-tag">Reliability</span></div></div><div class="relevant-pubs"><h4>Relevant Publications</h4><a href="publications.html" class="pub-link">Explore related publications &#10148;</a></div></div></div><section id="projects"><h2 class="section-title">Research Projects</h2><p class="section-intro">Research conducted at the <a href="https://optics.mc.ntu.edu.tw/en/" target="_blank" rel="noopener">Optical Systems Laboratory (OSL), National Taiwan University</a> and EN308 Laboratory, National Yunlin University of Science and Technology (YunTech).</p><div class="project-grid"><article class="project-card" id="mri-classification"><div class="project-media"><button class="project-image-button" type="button" aria-label="Enlarge MRI Brain Tumor Classification image"><img src="images/research/mri-classification.jpg" alt="MRI Brain Tumor Classification research illustration" loading="lazy" onerror="this.closest('.project-media').classList.add('image-missing');this.closest('button').hidden=true"><span class="image-enlarge" aria-hidden="true">View image ↗</span></button><div class="project-placeholder" aria-label="Research illustration pending"><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="8" width="36" height="32" rx="5"/><circle cx="17" cy="19" r="4"/><path d="m7 34 11-10 8 8 7-7 8 8"/></svg><span>Project illustration forthcoming</span></div></div><div class="project-body"><span class="project-status">Published research</span><h3>MRI Brain Tumor Classification</h3><p>Rotation-aware classification of brain tumors from MRI using Mod-SE(2), a geometric deep learning architecture that learns spatial and orientation-sensitive representations for computer-aided diagnostic research.</p><div class="project-tags"><span>Mod-SE(2)</span><span>MRI</span><span>Classification</span></div><a class="project-link" href="https://doi.org/10.1186/s12929-025-01213-y" target="_blank" rel="noopener noreferrer">Related publication ↗</a></div></article>
+<article class="project-card" id="mri-segmentation"><div class="project-media"><button class="project-image-button" type="button" aria-label="Enlarge MRI Brain Tumor Segmentation image"><img src="images/research/mri-segmentation.jpg" alt="MRI Brain Tumor Segmentation research illustration" loading="lazy" onerror="this.closest('.project-media').classList.add('image-missing');this.closest('button').hidden=true"><span class="image-enlarge" aria-hidden="true">View image ↗</span></button><div class="project-placeholder" aria-label="Research illustration pending"><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="8" width="36" height="32" rx="5"/><circle cx="17" cy="19" r="4"/><path d="m7 34 11-10 8 8 7-7 8 8"/></svg><span>Project illustration forthcoming</span></div></div><div class="project-body"><span class="project-status">Published research</span><h3>MRI Brain Tumor Segmentation</h3><p>Symmetry-aware segmentation of brain tumors in MRI using group-equivariant convolutions to delineate tumor regions at the pixel level and support quantitative imaging analysis.</p><div class="project-tags"><span>Mod-SE(2)</span><span>MRI</span><span>Segmentation</span></div><a class="project-link" href="https://doi.org/10.1186/s12929-025-01213-y" target="_blank" rel="noopener noreferrer">Related publication ↗</a></div></article>
+<article class="project-card" id="ct-segmentation"><div class="project-media"><button class="project-image-button" type="button" aria-label="Enlarge CT Lesion Segmentation image"><img src="images/research/ct-segmentation.jpg" alt="CT Lesion Segmentation research illustration" loading="lazy" onerror="this.closest('.project-media').classList.add('image-missing');this.closest('button').hidden=true"><span class="image-enlarge" aria-hidden="true">View image ↗</span></button><div class="project-placeholder" aria-label="Research illustration pending"><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="8" width="36" height="32" rx="5"/><circle cx="17" cy="19" r="4"/><path d="m7 34 11-10 8 8 7-7 8 8"/></svg><span>Project illustration forthcoming</span></div></div><div class="project-body"><span class="project-status">Research project</span><h3>CT Lesion Segmentation</h3><p>Investigating AI-based lesion delineation in computed tomography images, including contrast-enhanced and non-contrast CT, to support reproducible assessment of lesion morphology and extent.</p><div class="project-tags"><span>CT</span><span>Lesion segmentation</span></div></div></article>
+<article class="project-card" id="lesion-tracking"><div class="project-media"><button class="project-image-button" type="button" aria-label="Enlarge Lesion Tracking &amp; Quantitative Assessment image"><img src="images/research/lesion-tracking.jpg" alt="Lesion Tracking &amp; Quantitative Assessment research illustration" loading="lazy" onerror="this.closest('.project-media').classList.add('image-missing');this.closest('button').hidden=true"><span class="image-enlarge" aria-hidden="true">View image ↗</span></button><div class="project-placeholder" aria-label="Research illustration pending"><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="8" width="36" height="32" rx="5"/><circle cx="17" cy="19" r="4"/><path d="m7 34 11-10 8 8 7-7 8 8"/></svg><span>Project illustration forthcoming</span></div></div><div class="project-body"><span class="project-status">Research project</span><h3>Lesion Tracking &amp; Quantitative Assessment</h3><p>Developing automated lesion measurement and tracking across imaging observations to investigate changes in lesion size and extent and support longitudinal assessment.</p><div class="project-tags"><span>CT</span><span>Quantitative imaging</span><span>Tracking</span></div></div></article>
+<article class="project-card" id="colonomind"><div class="project-media"><button class="project-image-button" type="button" aria-label="Enlarge ColonoMind image"><img src="images/research/colonomind.jpg" alt="ColonoMind research illustration" loading="lazy" onerror="this.closest('.project-media').classList.add('image-missing');this.closest('button').hidden=true"><span class="image-enlarge" aria-hidden="true">View image ↗</span></button><div class="project-placeholder" aria-label="Research illustration pending"><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="8" width="36" height="32" rx="5"/><circle cx="17" cy="19" r="4"/><path d="m7 34 11-10 8 8 7-7 8 8"/></svg><span>Project illustration forthcoming</span></div></div><div class="project-body"><span class="project-status">Research prototype</span><h3>ColonoMind</h3><p>An explainable, multimodal agentic AI framework for four-class Mayo Endoscopic Subscore (MES 0–3) grading of ulcerative colitis from white-light colonoscopy, combining geometric deep learning, texture features, and decision refinement.</p><div class="project-tags"><span>Colonoscopy</span><span>MES</span><span>Agentic AI</span></div><a class="project-link" href="https://opg.optica.org/abstract.cfm?uri=DH-2026-M4B.3" target="_blank" rel="noopener noreferrer">Related publication ↗</a></div></article>
+<article class="project-card" id="colonosense"><div class="project-media"><button class="project-image-button" type="button" aria-label="Enlarge ColonoSense image"><img src="images/research/colonosense.jpg" alt="ColonoSense research illustration" loading="lazy" onerror="this.closest('.project-media').classList.add('image-missing');this.closest('button').hidden=true"><span class="image-enlarge" aria-hidden="true">View image ↗</span></button><div class="project-placeholder" aria-label="Research illustration pending"><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="8" width="36" height="32" rx="5"/><circle cx="17" cy="19" r="4"/><path d="m7 34 11-10 8 8 7-7 8 8"/></svg><span>Project illustration forthcoming</span></div></div><div class="project-body"><span class="project-status">Research prototype</span><h3>ColonoSense</h3><p>A research-stage clinical decision-support framework for ulcerative colitis integrating structured patient information, clinical guideline retrieval, and statistical reasoning through an orchestrating AI agent to generate traceable, patient-specific responses.</p><div class="project-tags"><span>Agentic RAG</span><span>Clinical decision support</span></div></div></article>
+<article class="project-card" id="model-agreement"><div class="project-media"><button class="project-image-button" type="button" aria-label="Enlarge Model Agreement &amp; Reliability image"><img src="images/research/model-agreement.jpg" alt="Model Agreement &amp; Reliability research illustration" loading="lazy" onerror="this.closest('.project-media').classList.add('image-missing');this.closest('button').hidden=true"><span class="image-enlarge" aria-hidden="true">View image ↗</span></button><div class="project-placeholder" aria-label="Research illustration pending"><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="8" width="36" height="32" rx="5"/><circle cx="17" cy="19" r="4"/><path d="m7 34 11-10 8 8 7-7 8 8"/></svg><span>Project illustration forthcoming</span></div></div><div class="project-body"><span class="project-status">Research project</span><h3>Model Agreement &amp; Reliability</h3><p>Investigating agreement and disagreement across medical imaging AI models, including ensemble voting and confidence patterns, to characterize prediction consistency and identify cases that may require further review.</p><div class="project-tags"><span>Model agreement</span><span>Ensemble learning</span><span>Reliability</span></div></div></article></div></section><dialog id="project-lightbox" class="project-lightbox" aria-label="Research image"><button type="button" aria-label="Close image" class="lightbox-close">×</button><img alt=""></dialog></main>
+<footer>
         <h3 style="color: #fff; margin-top: 0; font-size: 1.0rem;">Clara Lavita Angelina</h3>
         <div class="footer-links">
             <a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank">Google Scholar</a>
             <a href="https://orcid.org/0000-0002-0375-3759" target="_blank">ORCID</a>
             <a href="https://www.linkedin.com/in/clara-lavita-angelina" target="_blank">LinkedIn</a>
-            <a href="mailto:claralavita52@gmail.com">Email</a>
+            <a href="mailto:clara_lavita_angelina@polman-babel.ac.id">Email</a>
         </div>
         <p style="margin-top: 30px; opacity: 0.6; font-size: 0.8rem;">&copy; 2026 Clara Lavita Angelina. All rights reserved.</p>
     </footer>
 
-    <script>
-        function toggleDetails(btn) {
-            const card = btn.closest('.research-card');
-            card.classList.toggle('expanded');
-            btn.innerHTML = card.classList.contains('expanded') ? 'Show Less &#10148;' : 'Read More &#10148;';
-        }
-    </script>
+    <script>function toggleDetails(btn){const card=btn.closest('.research-card');const expanded=card.classList.toggle('expanded');btn.setAttribute('aria-expanded',String(expanded));btn.textContent=expanded?'Show Less ↗':'Read More ↗';}const lightbox=document.getElementById('project-lightbox');document.querySelectorAll('.project-image-button').forEach(b=>b.addEventListener('click',()=>{const img=b.querySelector('img');if(!img.naturalWidth)return;lightbox.querySelector('img').src=img.src;lightbox.querySelector('img').alt=img.alt;lightbox.showModal()}));lightbox.querySelector('button').addEventListener('click',()=>lightbox.close());lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close()});</script>
 </body>
 </html>
