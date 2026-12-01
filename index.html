@@ -165,7 +165,9 @@
             .news-wrapper { max-height: 360px; }
         }
     </style>
-</head>
+<style>
+.academic-section{margin:22px 0;scroll-margin-top:90px}.academic-section h2{margin:0 0 18px;color:var(--text-color);font-size:1.35rem}.academic-hero{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:center}.academic-hero img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 36%;border-radius:12px}.academic-hero h1{font-size:2rem;line-height:1.2;margin:0 0 8px}.academic-hero p{line-height:1.65}.academic-headline{color:var(--accent-gold);font-weight:700}.academic-links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.academic-links a,.profile-extra a{color:var(--accent-gold);font-weight:700}.academic-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.academic-row{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--badge-bg,#E2F1FA)}.academic-row>span{color:var(--accent-gold);font-size:.85rem;font-weight:700}.academic-row small{display:block;line-height:1.5;margin-top:4px}.advisor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:14px}.advisor-card{background:var(--bg-color);border:1px solid #E2F1FA;padding:18px 12px;text-align:center;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:7px}.advisor-avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;background:#E2F1FA;display:grid;place-items:center;color:var(--accent-gold);font-weight:700;font-size:1.35rem}.advisor-card a{color:var(--text-color);font-weight:700}.advisor-role{font-size:.78rem;color:var(--accent-gold);font-weight:700}.advisor-card small{line-height:1.5}.profile-extra{margin-top:15px}.publication-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}.publication-tools input{flex:1;min-width:180px;padding:10px;border:1px solid var(--primary-color);border-radius:6px;background:var(--bg-color);color:var(--text-color)}.publication-tools button,.category-toggle{font:inherit;color:var(--accent-gold);background:none;border:1px solid var(--primary-color);border-radius:6px;padding:8px;cursor:pointer}.category-toggle{border:none;text-align:left;font-weight:700;padding:0}.academic-section .stats-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(94px,1fr));gap:10px}.academic-section .stat-item{text-align:center}.academic-section .stat-num{font-size:1.5rem;font-weight:800;color:var(--accent-gold)}.academic-section .stat-label{font-size:.75rem}.academic-section .pub-item{padding:16px 0;border-bottom:1px solid #E2F1FA}.academic-section .pub-title{font-weight:700}.academic-section .pub-authors,.academic-section .pub-venue{font-size:.9rem;margin-top:5px}.academic-section .pi-name{font-weight:800;color:var(--accent-gold)}.academic-section .badge{display:inline-block;font-size:.65rem;margin-left:6px;padding:3px 6px;background:#E2F1FA;border-radius:4px}.academic-section .btn-read{font-size:.8rem;color:var(--accent-gold);font-weight:700}.academic-section .filter-btn{border:1px solid var(--primary-color);background:var(--bg-color);color:var(--text-color);border-radius:6px;padding:6px 10px;margin:3px;cursor:pointer}.academic-section .filter-btn.active{background:var(--primary-color);color:white}.academic-section .pub-section{margin-top:24px}.academic-section .category-note,.academic-note{font-size:.85rem;line-height:1.5}.academic-section [hidden],[hidden]{display:none!important}.academic-awards{display:grid;gap:10px}.academic-award{display:grid;grid-template-columns:110px 1fr;gap:12px;border-bottom:1px solid #E2F1FA;padding:10px 0}.academic-award time{color:var(--accent-gold);font-weight:700;font-size:.85rem}.academic-award small{display:block;margin-top:4px}.academic-section .news-wrapper{max-height:330px;overflow:auto}@media(max-width:700px){.academic-hero,.academic-two{grid-template-columns:1fr}.academic-hero img{width:170px;justify-self:center}.academic-row{grid-template-columns:100px 1fr}.academic-award{grid-template-columns:90px 1fr}}
+</style></head>
 <body>
     <header>
         <a href="index.html" class="logo">
@@ -185,30 +187,7 @@
         </nav>
     </header>
 
-    <div class="container">
-
-        <div class="two-col-grid">
-
-            <div class="bento-item">
-                <span class="tag" style="background: #E2F1FA; color: var(--accent-gold);">Welcome</span>
-                <div class="welcome-hero">
-                    <img src="images/about/profile.jpeg" alt="Clara Lavita Angelina" class="welcome-photo">
-                    <div class="welcome-name">Clara Lavita Angelina</div>
-                    <div class="welcome-tagline">PhD Researcher &middot; Electrical Engineer &middot; Lecturer &middot; Lifelong Learner</div>
-                    <p class="welcome-intro">
-                        I'm a PhD researcher at <strong>National Yunlin University of Science and Technology, Taiwan</strong>, working at the intersection of <strong>biomedical imaging</strong>, <strong>geometric deep learning</strong>, and <strong>medical image segmentation &amp; classification</strong>. I'm also a lecturer at Politeknik Manufaktur Negeri Bangka Belitung, Indonesia, drawn to AI problems with real clinical impact.
-                    </p>
-                    <div class="welcome-cta">
-                        <a href="about.html" class="btn-primary">About Me &#10148;</a>
-                        <a href="research.html" class="btn-secondary">My Research</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="bento-item" style="background: #F4FAFE; border: 1px solid #EAEAEA;">
-                <span class="tag" style="background: #E2F1FA; color: var(--accent-gold);">What's New</span>
-                <div class="news-wrapper">
-                    <ul class="news-list">
+    <main class="container"><section class="bento-item academic-section academic-hero"><img src="images/about/profile.jpeg" alt="Clara Lavita Angelina"><div><h1>Clara Lavita Angelina</h1><p class="academic-headline">Ph.D. Candidate · Biomedical AI Researcher · Lecturer</p><p>I am a Ph.D. candidate at the Graduate School of Engineering Science and Technology, National Yunlin University of Science and Technology (YunTech), Taiwan, a Research Assistant at National Taiwan University (NTU), and a Lecturer at Politeknik Manufaktur Negeri Bangka Belitung, Indonesia. My research focuses on geometric deep learning, biomedical imaging, and agentic AI for robust, explainable and clinically applicable medical image analysis. I developed the Mod-SE(2) framework published in the Journal of Biomedical Science.</p><div class="academic-links"><a href="mailto:clara_lavita_angelina@polman-babel.ac.id">Email</a><a href="https://scholar.google.com/citations?user=XUPXyj0AAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-0375-3759">ORCID</a><a href="https://www.linkedin.com/in/clara-lavita-angelina">LinkedIn</a><a href="cv.html">Academic CV</a></div></div></section><section id="news" class="bento-item academic-section"><h2>What's New</h2><div class="news-wrapper"><ul class="news-list"><li class="news-item"><div class="news-date">Oct 2026</div><div class="news-text">IET ICETA — Excellent Paper Award.</div></li><li class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">ColonoMind received the Bronze Award at NTU Precision Medicine Demo Day.</div></li><li class="news-item"><div class="news-date">Jul 2026</div><div class="news-text">Honorable Mention Paper Award at the 16th Conference on Network Intelligence and Applications.</div></li><li class="news-item"><div class="news-date">Jun 2026</div><div class="news-text">Phi Tau Phi Scholastic Honor Society recognition.</div></li>
                     <li class="news-item">
                         <div class="news-date">2026</div>
                         <div class="news-text">New paper in <a href="publications.html" class="journal-link">Journal of Biomedical Science</a> on Mod-SE(2): a geometric deep learning framework for brain tumor classification and segmentation in MRI.</div>
@@ -222,7 +201,7 @@
                         <div class="news-text">&#127942; Won <span class="highlight-award">Best Student Poster Award</span> at OPTIC 2025.</div>
                     </li>
                     <li class="news-item">
-                        <div class="news-date">2025</div>
+                        <div class="news-date">Nov 2024</div>
                         <div class="news-text">&#129353; <span class="highlight-award">3rd Place</span> at the FitiPower AI Green Technology Competition.</div>
                     </li>
                     <li class="news-item">
@@ -237,33 +216,7 @@
                         <div class="news-date">2021</div>
                         <div class="news-text">&#127942; <span class="highlight-award">Best Paper Award</span> at IEEE ECBIOS 2021 for VGG19-based classification of pancreatic cystic types.</div>
                     </li>
-                    </ul>
-                </div>
-                <a href="activity.html" class="news-see-all">See full activity timeline &#10148;</a>
-            </div>
-
-        </div>
-
-        <div class="stats-banner">
-            <div class="stat">
-                <span class="stat-num">12</span>
-                <span class="stat-label">Publications</span>
-            </div>
-            <div class="stat">
-                <span class="stat-num">4</span>
-                <span class="stat-label">Awards &amp; Honors</span>
-            </div>
-            <div class="stat">
-                <span class="stat-num">2</span>
-                <span class="stat-label">Degrees in Taiwan</span>
-            </div>
-            <div class="stat">
-                <span class="stat-num"><span class="accent-gold">PhD</span></span>
-                <span class="stat-label">&#127891; In Progress</span>
-            </div>
-        </div>
-
-        <div class="bento-item">
+                    </ul></div><a href="activity.html">See full activity timeline &#10148;</a></section><div class="academic-two"><section  class="bento-item academic-section"><h2>Academic Background</h2><div class="academic-timeline"><div class="academic-row"><span>2022 – Present</span><div><strong>Ph.D. in Electrical Engineering</strong><small>National Yunlin University of Science and Technology, Taiwan</small></div></div><div class="academic-row"><span>2020 – 2022</span><div><strong>Master of Engineering · GPA 4.00</strong><small>National Yunlin University of Science and Technology, Taiwan</small></div></div><div class="academic-row"><span>2016 – 2018</span><div><strong>Bachelor of Applied Engineering · GPA 3.77</strong><small>Politeknik Manufaktur Negeri Bangka Belitung, Indonesia</small></div></div><div class="academic-row"><span>2012 – 2015</span><div><strong>Associate Degree (Diploma III) · GPA 3.57</strong><small>Politeknik Manufaktur Negeri Bangka Belitung, Indonesia</small></div></div></div></section><section  class="bento-item academic-section"><h2>Professional Experience</h2><div class="academic-timeline"><div class="academic-row"><span>09/2025 – Present</span><div><strong>Lecturer</strong><small>Politeknik Manufaktur Negeri Bangka Belitung, Indonesia</small></div></div><div class="academic-row"><span>06/2024 – Present</span><div><strong>Research Assistant</strong><small>National Taiwan University, Taiwan</small></div></div><div class="academic-row"><span>11/2015 – 02/2020</span><div><strong>Laboratory Instructor</strong><small>Politeknik Manufaktur Negeri Bangka Belitung, Indonesia</small></div></div><div class="academic-row"><span>2019</span><div><strong>English Trainer</strong><small>Politeknik Manufaktur Negeri Bangka Belitung, Indonesia</small></div></div></div></section></div><section id="advisors" class="bento-item academic-section"><h2>Academic &amp; Research Advisors</h2><div class="advisor-grid"><article class="advisor-card"><div class="advisor-avatar" aria-hidden="true">YL</div><span class="advisor-role">Doctoral Advisor</span><a href="https://scholars.lib.ntu.edu.tw/entities/person/596233f9-7c14-4f17-a0d5-c2e3d95365ec" target="_blank" rel="noopener">Prof. Yuan Luo</a><small>Director, Institute of Medical Device and Imaging</small><small>National Taiwan University</small></article><article class="advisor-card"><img class="advisor-avatar" src="https://ids.yuntech.edu.tw/upload/student_b/twL_student_25A27_u7oZYT6yZD.jpg" alt="Prof. Hsuan-Ting Chang" loading="lazy"><span class="advisor-role">Doctoral Advisor</span><a href="https://bfx.yuntech.edu.tw/team/ins.php?index_id=37" target="_blank" rel="noopener">Prof. Hsuan-Ting Chang</a><small>Dean, College of Intelligent Technology (智慧科技學院)</small><small>National Yunlin University of Science and Technology</small></article><article class="advisor-card"><div class="advisor-avatar" aria-hidden="true">PCY</div><span class="advisor-role">Lung Imaging Research Advisor</span><a href="https://scholars.lib.ntu.edu.tw/entities/person/c26d1a0b-0599-47ca-bf08-128b5e831f55" target="_blank" rel="noopener">Prof. Pan-Chyr Yang</a><small>Distinguished Chair Professor for Research</small><small>National Taiwan University</small></article><article class="advisor-card"><div class="advisor-avatar" aria-hidden="true">FRX</div><span class="advisor-role">Brain Imaging Research Advisor</span><a href="https://iipp.stpi.niar.org.tw/mentor/22289" target="_blank" rel="noopener">Prof. Fu-Ren Xiao</a><small>Associate Professor, Institute of Medical Device and Imaging</small><small>National Taiwan University</small></article><article class="advisor-card"><div class="advisor-avatar" aria-hidden="true">SCW</div><span class="advisor-role">Colonoscopy Imaging Research Advisor</span><a href="https://www.ntuh.gov.tw/Med/Vcard.action?q_itemCode=178&amp;q_type=A03" target="_blank" rel="noopener">Prof. Shu-Chen Wei</a><small>Clinical Professor, Department of Internal Medicine</small><small>National Taiwan University Hospital</small></article></div></section><div class="bento-item">
             <span class="tag" style="background: #E2F1FA; color: var(--accent-gold);">Academic Profiles</span>
             <div class="profiles-grid">
                 <a href="https://www.scopus.com/authid/detail.uri?authorId=57198815491" target="_blank" class="profile-card scopus">
@@ -294,69 +247,166 @@
                     <div class="profile-link">View on Google Scholar &#10148;</div>
                 </a>
             </div>
-            <p class="profiles-note">Stats last updated: May 2026</p>
-        </div>
-
-        <div class="bento-item">
-            <span class="tag" style="background: #E2F1FA; color: var(--accent-gold);">Featured Publications</span>
-            <div class="pubs-grid">
-                <div class="pub-card">
-                    <span class="pub-badge">Journal &middot; 2026</span>
-                    <h3 class="pub-title">Mod-SE(2): A Geometric Deep Learning Framework for Brain Tumor Classification &amp; Segmentation in MRI Images</h3>
-                    <div class="pub-venue">Journal of Biomedical Science &middot; vol. 33, Art. 11</div>
-                    <div class="pub-year">Geometric Deep Learning &middot; Brain MRI</div>
-                </div>
-                <div class="pub-card">
-                    <span class="pub-badge">SPIE &middot; 2026</span>
-                    <h3 class="pub-title">Towards Smart Scoring: A Mod-Cls-SE(2) Network with Feedback Agent for Mayo Endoscopic Subscore Grading</h3>
-                    <div class="pub-venue">SPIE Photonics West &middot; San Francisco</div>
-                    <div class="pub-year">Endoscopy &middot; Equivariant CNN</div>
-                </div>
-                <div class="pub-card">
-                    <span class="pub-badge">Journal &middot; 2024</span>
-                    <h3 class="pub-title">Classification of Pancreatic Cystic Lesions Using ResNet</h3>
-                    <div class="pub-venue">Procedia Computer Science &middot; vol. 234</div>
-                    <div class="pub-year">Medical Imaging &middot; Classification</div>
-                </div>
+            <p class="profiles-note">Stats last updated: May 2026</p><div class="profile-extra"><a href="https://orcid.org/0000-0002-0375-3759">ORCID</a> · <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6912885/">SINTA</a></div>
+        </div><section id="publications" class="bento-item academic-section"><h2>Publications</h2><div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-num" data-stat="total">0</div>
+                <div class="stat-label">Total</div>
             </div>
-            <a href="publications.html" class="pillar-link" style="margin-top: 22px; align-self: flex-start;">View All Publications &#10148;</a>
-        </div>
-
-        <div class="bento-item">
-            <span class="tag" style="background: #E2F1FA; color: var(--accent-gold);">Research Focus</span>
-            <div class="pillars-grid">
-                <a href="research.html" class="pillar-card">
-                    <div class="pillar-title">Geometric Deep Learning</div>
-                    <p class="pillar-brief">Group-equivariant SE(2) CNNs (Mod-SE(2)) that respect rotational symmetry in medical images.</p>
-                </a>
-                <a href="research.html" class="pillar-card">
-                    <div class="pillar-title">Medical Image Segmentation</div>
-                    <p class="pillar-brief">Brain tumor and cell segmentation using symmetry-aware networks and benchmarked U-Net variants.</p>
-                </a>
-                <a href="research.html" class="pillar-card">
-                    <div class="pillar-title">Diagnostic Classification</div>
-                    <p class="pillar-brief">AI-assisted classification of pancreatic cystic lesions, Alzheimer severity, and endoscopic grading.</p>
-                </a>
-                <a href="research.html" class="pillar-card">
-                    <div class="pillar-title">Biomedical Imaging &amp; AI</div>
-                    <p class="pillar-brief">Vision transformers, CAD systems, and microscopy image analysis for clinical decision support.</p>
-                </a>
+            <div class="stat-item">
+                <div class="stat-num" data-stat="journals">0</div>
+                <div class="stat-label">Journals</div>
             </div>
-            <a href="research.html" class="pillar-link" style="margin-top: 22px; align-self: flex-start;">Discover Research Details &#10148;</a>
+            <div class="stat-item">
+                <div class="stat-num" data-stat="conferences">0</div>
+                <div class="stat-label">Conferences</div>
+            </div>
+            <div class="stat-item"><div class="stat-num" data-stat="awards">0</div><div class="stat-label">Award Papers</div></div><div class="stat-item"><div class="stat-num" data-stat="q1">—</div><div class="stat-label">Verified Q1</div></div><div class="stat-item"><div class="stat-num" data-stat="q2">—</div><div class="stat-label">Verified Q2</div></div><div class="stat-item"><div class="stat-num" data-stat="sinta">—</div><div class="stat-label">Verified SINTA</div></div><div class="stat-item"><div class="stat-num" data-stat="posters">—</div><div class="stat-label">Listed Posters</div></div>
         </div>
 
-    </div>
+        <div class="publication-tools"><label for="pub-search">Search publications</label><input id="pub-search" type="search" placeholder="Title, author, venue or keyword"><button type="button" id="toggle-pubs">Collapse all</button></div><div class="year-filter">
+            <span class="filter-label">Filter by year:</span>
+            <button class="filter-btn active" data-year="all">All</button>
+        </div>
+        <p class="result-count" id="result-count"></p>
 
-    <footer>
+        <!-- =========== JOURNAL ARTICLES =============== -->
+        <section class="pub-section">
+        <h3 class="category-title"><button type="button" class="category-toggle" aria-expanded="true">Journal Articles <span aria-hidden="true">▾</span></button></h3>
+        <p class="category-note">Peer-reviewed journal papers in biomedical imaging and AI.</p>
+        <div class="pub-list">
+<div class="pub-item"><div class="pub-content"><div class="pub-title">Adaptive PID control using TSK elliptic fuzzy and static feedforward for observable disturbance rejection in industrial heating ovens<span class="badge badge-journal">JOURNAL</span></div><div class="pub-authors">A. Rospawan, <span class="pi-name">C. L. Angelina</span>, I. M. A. Setiawan, Z. Saputra, Ocsirendi, A. Febriansyah, I. Dwisaputra, D. R. Harahap</div><div class="pub-venue">Journal of Mechatronics, Electrical Power, and Vehicular Technology, vol. 17, no. 1, pp. 194–205, <span class="pub-year">2026</span>.</div></div><div class="pub-actions"><a href="https://doi.org/10.55981/j.mev.2026.1094" class="btn-read" target="_blank" rel="noopener">Read Article &#10148;</a></div></div>
+<div class="pub-item"><div class="pub-content"><div class="pub-title">Adaptive Nonlinear PID Control of DC Motor Position Using a Polynomial Fuzzy Long Short-Term Memory Neural Network<span class="badge badge-journal">JOURNAL</span></div><div class="pub-authors">A. Rospawan, <span class="pi-name">C. L. Angelina</span>, et al.</div><div class="pub-venue">International Journal of Automotive and Mechanical Engineering, vol. 22, no. 3, pp. 12821–12836, <span class="pub-year">2025</span>.</div></div><div class="pub-actions"><a href="https://doi.org/10.15282/ijame.22.3.2025.20.0977" class="btn-read" target="_blank" rel="noopener">Read Article &#10148;</a></div></div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Mod-SE(2): A Geometric Deep Learning Framework for Brain Tumor Classification and Segmentation in MRI Images<span class="badge badge-journal">JOURNAL</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, F. R. Xiao, S. Vyas, P.-C. Yang, H. T. Chang, and Y. Luo</div>
+                    <div class="pub-venue"><span class="journal-name">Journal of Biomedical Science</span>, vol. 33, Art. 11, <span class="pub-year">2026</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://doi.org/10.1186/s12929-025-01213-y" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">A Benchmark Study of DeepLabV3+, U-Net++, and Attention U-Net for Blood Cell Segmentation<span class="badge badge-journal">JOURNAL</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span> and A. Rospawan</div>
+                    <div class="pub-venue"><span class="journal-name">Green Intelligent Systems and Applications</span>, vol. 5, no. 1, pp. 61&ndash;73, <span class="pub-year">2025</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Direct Control Strategy Using Polynomial Fuzzy-Based Adaptive Fractional Order PID Controller<span class="badge badge-journal">JOURNAL</span></div>
+                    <div class="pub-authors">A. Rospawan, <span class="pi-name">C. L. Angelina</span>, et al.</div>
+                    <div class="pub-venue"><span class="journal-name">Makara Journal of Technology</span>, vol. 29, no. 2, <span class="pub-year">2025</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Classification of Pancreatic Cystic Lesions Using ResNet<span class="badge badge-journal">JOURNAL</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, C. M. Pan, T. C. Lee, et al.</div>
+                    <div class="pub-venue"><span class="journal-name">Procedia Computer Science</span>, vol. 234, pp. 357&ndash;363, <span class="pub-year">2024</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Deep-Learning-Enabled Computer-Aided Diagnosis in the Classification of Pancreatic Cystic Lesions<span class="badge badge-journal">JOURNAL</span></div>
+                    <div class="pub-authors">T. C. Lee, <span class="pi-name">C. L. Angelina</span>, et al.</div>
+                    <div class="pub-venue"><span class="journal-name">Diagnostics</span>, vol. 13, no. 7, Art. 1289, <span class="pub-year">2023</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://doi.org/10.3390/diagnostics13071289" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+        </div>
+        </section>
+
+        <!-- =========== CONFERENCE PAPERS & PROCEEDINGS =============== -->
+        <section class="pub-section">
+        <h3 class="category-title"><button type="button" class="category-toggle" aria-expanded="true">Conference Papers &amp; Proceedings <span aria-hidden="true">▾</span></button></h3>
+        <p class="category-note">Peer-reviewed conference and proceedings papers.</p>
+        <div class="pub-list">
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Towards Smart Scoring: A Mod-Cls-SE(2) Network with Feedback Agent for Mayo Endoscopic Subscore Grading<span class="badge badge-proceedings">SPIE</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, S. Vyas, H.-Y. Wu, S.-C. Wei, H. T. Chang, and Y. Luo</div>
+                    <div class="pub-venue"><span class="journal-name">Advanced Biomedical and Clinical Diagnostic and Surgical Guidance Systems XXIV</span>, SPIE Photonics West, San Francisco, <span class="pub-year">2026</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Symmetry-Aware Mod-Seg-SE(2) Framework for MRI Brain Tumor Segmentation<span class="badge badge-proceedings">SPIE</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, S. Vyas, F.-R. Xiao, Y. Luo, and H. T. Chang</div>
+                    <div class="pub-venue"><span class="journal-name">Advanced Biomedical and Clinical Diagnostic and Surgical Guidance Systems XXIV</span>, SPIE Photonics West, San Francisco, <span class="pub-year">2026</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Cell Mod-SE(2): Group Equivariant Deep Learning for Multi-Class Analysis of Phase Contrast Microscopy Images<span class="badge badge-proceedings">SPIE</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, S. Vyas, H.-P. Chiu, H. T. Chang, et al.</div>
+                    <div class="pub-venue"><span class="journal-name">Computational Optical Imaging and Artificial Intelligence in Biomedical Sciences III</span>, SPIE, <span class="pub-year">2026</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Alzheimer Severity Classification Using Mod-SE(2) CNN Geometric Deep Learning<span class="badge badge-proceedings">SPIE</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, S. Vyas, Y. Luo, and H. T. Chang</div>
+                    <div class="pub-venue"><span class="journal-name">Biomedical Imaging and Sensing Conference (BISC)</span>, Proc. SPIE 13702, pp. 37&ndash;42, <span class="pub-year">2025</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Hybrid Vision Transformer for Classification of Pancreatic Cystic Lesions<span class="badge badge-proceedings">IEEE</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, Y. K. Chou, T. C. Lee, et al.</div>
+                    <div class="pub-venue"><span class="journal-name">IEEE ICCE-Taiwan</span>, <span class="pub-year">2023</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">AI for Diagnosis of Pancreatic Cystic Lesions Using Patch-Based Segmentation<span class="badge badge-proceedings">TAAI</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, T. C. Lee, et al.</div>
+                    <div class="pub-venue"><span class="journal-name">TAAI Conference</span>, <span class="pub-year">2023</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-content">
+                    <div class="pub-title">Computer-Aided Classification of Pancreatic Cystic Types Using VGG19<span class="badge badge-award">BEST PAPER</span></div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, T. C. Lee, et al.</div>
+                    <div class="pub-venue"><span class="journal-name">IEEE ECBIOS</span> &mdash; Best Paper Award, <span class="pub-year">2021</span>.</div>
+                </div>
+                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+            </div>
+
+        </div>
+        </section><p class="academic-note">Counts reflect the records listed here, not database totals. Quartile and SINTA counts remain unreported until year-specific indexing is independently verified. Conference acceptances and presentations without published proceedings are not counted as published articles.</p></section><section id="research" class="bento-item academic-section"><h2>Research &amp; Projects</h2><div class="pillars-grid"><a class="pillar-card" href="research.html"><div class="pillar-title">Geometric Deep Learning</div><p class="pillar-brief">Mod-SE(2), group equivariance and symmetry-aware representation learning.</p></a><a class="pillar-card" href="research.html"><div class="pillar-title">AI for Medical Imaging</div><p class="pillar-brief">Brain MRI, pancreatic cystic lesion classification and endoscopic imaging.</p></a><a class="pillar-card" href="research.html"><div class="pillar-title">Agentic &amp; Trustworthy AI</div><p class="pillar-brief">Feedback agents, explainability and clinical decision support, including ColonoMind.</p></a><a class="pillar-card" href="research.html"><div class="pillar-title">Computational Biomedical Imaging</div><p class="pillar-brief">Microscopy and medical image segmentation.</p></a></div><a href="research.html">Explore research &#10148;</a></section><section id="awards" class="bento-item academic-section"><h2>Honors &amp; Awards</h2><div class="academic-awards"><article class="academic-award"><time>2026-10-23</time><div><strong>Excellent Paper Award</strong><small>IET ICETA 2026 — MeshCNN Network for Automatic Laparoscopic Liver Segmentation</small></div></article><article class="academic-award"><time>2026-09-19</time><div><strong>Bronze Award</strong><small>NTU Precision Medicine Demo Day — National Precision Medicine Innovation and Entrepreneurship Competition, ColonoMind</small></div></article><article class="academic-award"><time>2026-07-10</time><div><strong>Honorable Mention Paper Award (佳作論文獎)</strong><small>16th Conference on Network Intelligence and Applications — Geometric Network Based on MeshCNN for Automatic Laparoscopic Liver Segmentation</small></div></article><article class="academic-award"><time>2026-06-01</time><div><strong>Phi Tau Phi Scholastic Honor Society</strong><small>Honorary membership, YunTech chapter (2026)</small></div></article><article class="academic-award"><time>2026</time><div><strong>Second Place Oral Presentation Award</strong><small>TSIBD 2026</small></div></article><article class="academic-award"><time>2026</time><div><strong>Student Conference Support</strong><small>SPIE Photonics West</small></div></article><article class="academic-award"><time>2025</time><div><strong>Best Student Poster Award</strong><small>OPTIC 2025</small></div></article><article class="academic-award"><time>2025</time><div><strong>Top 10 Finalist — 5th Place</strong><small>Indonesia Healthcare Innovation Awards VIII — Health Information Technology Innovation (final score 78.57)</small></div></article><article class="academic-award"><time>2025-06-01</time><div><strong>Phi Tau Phi Scholastic Honor Society</strong><small>Honorary membership, YunTech chapter (2025)</small></div></article><article class="academic-award"><time>2024-11-28</time><div><strong>Third Place</strong><small>Fitipower AI Green Technology Sustainable Innovation Competition</small></div></article><article class="academic-award"><time>2021</time><div><strong>Best Paper Award</strong><small>IEEE ECBIOS 2021</small></div></article></div></section><section id="activity" class="bento-item academic-section"><h2>Academic Activities &amp; Service</h2><p>Conferences, teaching, professional organizations and academic service.</p><a href="activity.html">View academic activity timeline &#10148;</a></section></main>
+<footer>
         <h3 style="color: #fff; margin-top: 0; font-size: 1.0rem;">Clara Lavita Angelina</h3>
         <div class="footer-links">
             <a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank">Google Scholar</a>
             <a href="https://orcid.org/0000-0002-0375-3759" target="_blank">ORCID</a>
             <a href="https://www.linkedin.com/in/clara-lavita-angelina" target="_blank">LinkedIn</a>
-            <a href="mailto:claralavita52@gmail.com">Email</a>
+            <a href="mailto:clara_lavita_angelina@polman-babel.ac.id">Email</a>
         </div>
         <p style="margin-top: 30px; opacity: 0.6; font-size: 0.8rem;">&copy; 2026 Clara Lavita Angelina. All rights reserved.</p>
     </footer>
 
-</body>
+<script>(function(){const root=document.getElementById('publications')||document.querySelector('.container');if(!root)return;const items=[...root.querySelectorAll('.pub-item')],sections=[...root.querySelectorAll('.pub-section')],filter=root.querySelector('.year-filter'),search=root.querySelector('#pub-search'),result=root.querySelector('#result-count');if(!filter||!search)return;let year='all',collapsed=false;items.forEach(i=>{i.dataset.year=i.querySelector('.pub-year')?.textContent.match(/20\d{2}/)?.[0]||''});const counts={total:items.length,journals:sections.filter(s=>s.querySelector('.category-title').textContent.includes('Journal Articles')).reduce((n,s)=>n+s.querySelectorAll('.pub-item').length,0),conferences:sections.filter(s=>s.querySelector('.category-title').textContent.includes('Conference')).reduce((n,s)=>n+s.querySelectorAll('.pub-item').length,0),awards:items.filter(i=>i.querySelector('.badge-award')).length,posters:sections.filter(s=>s.querySelector('.category-title').textContent.includes('Poster')).reduce((n,s)=>n+s.querySelectorAll('.pub-item').length,0)};Object.entries(counts).forEach(([k,v])=>{const e=root.querySelector('[data-stat="'+k+'"]');if(e)e.textContent=v});[...new Set(items.map(i=>i.dataset.year).filter(Boolean))].sort().reverse().forEach(y=>{const b=document.createElement('button');b.className='filter-btn';b.dataset.year=y;b.textContent=y;filter.append(b)});function apply(){let n=0;items.forEach(i=>{const show=(year==='all'||i.dataset.year===year)&&i.textContent.toLowerCase().includes(search.value.trim().toLowerCase());i.hidden=!show;if(show)n++});sections.forEach(s=>s.hidden=![...s.querySelectorAll('.pub-item')].some(i=>!i.hidden));result.textContent='Showing '+n+' of '+items.length+' listed publications';}filter.addEventListener('click',e=>{const b=e.target.closest('button[data-year]');if(!b)return;year=b.dataset.year;filter.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));apply()});search.addEventListener('input',apply);function setSection(s,c){s.querySelector('.pub-list').hidden=c;s.querySelector('.category-toggle').setAttribute('aria-expanded',String(!c));}sections.forEach(s=>s.querySelector('.category-toggle')?.addEventListener('click',()=>setSection(s,!s.querySelector('.pub-list').hidden)));root.querySelector('#toggle-pubs').addEventListener('click',e=>{collapsed=!collapsed;sections.forEach(s=>setSection(s,collapsed));e.target.textContent=collapsed?'Expand all':'Collapse all'});apply();})();</script></body>
 </html>
