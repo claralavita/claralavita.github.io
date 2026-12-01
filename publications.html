@@ -145,11 +145,12 @@
 
         .pub-number { display: inline-block; background-color: var(--badge-bg); color: var(--accent-gold); border: 1px solid #BDDDF0; border-radius: 4px; padding: 1px 8px; font-size: 0.72rem; font-weight: 700; margin-right: 8px; vertical-align: 2px; letter-spacing: 0.5px; white-space: nowrap; }
     </style>
-</head>
+<style>
+.academic-section{margin:22px 0;scroll-margin-top:90px}.academic-section h2{margin:0 0 18px;color:var(--text-color);font-size:1.35rem}.academic-hero{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:center}.academic-hero img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 36%;border-radius:12px}.academic-hero h1{font-size:2rem;line-height:1.2;margin:0 0 8px}.academic-hero p{line-height:1.65}.academic-headline{color:var(--accent-gold);font-weight:700}.academic-links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.academic-links a,.profile-extra a{color:var(--accent-gold);font-weight:700}.academic-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.academic-row{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--badge-bg,#E2F1FA)}.academic-row>span{color:var(--accent-gold);font-size:.85rem;font-weight:700}.academic-row small{display:block;line-height:1.5;margin-top:4px}.advisor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:14px}.advisor-card{background:var(--bg-color);border:1px solid #E2F1FA;padding:18px 12px;text-align:center;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:7px}.advisor-avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;background:#E2F1FA;display:grid;place-items:center;color:var(--accent-gold);font-weight:700;font-size:1.35rem}.advisor-card a{color:var(--text-color);font-weight:700}.advisor-role{font-size:.78rem;color:var(--accent-gold);font-weight:700}.advisor-card small{line-height:1.5}.profile-extra{margin-top:15px}.publication-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}.publication-tools input{flex:1;min-width:180px;padding:10px;border:1px solid var(--primary-color);border-radius:6px;background:var(--bg-color);color:var(--text-color)}.publication-tools button,.category-toggle{font:inherit;color:var(--accent-gold);background:none;border:1px solid var(--primary-color);border-radius:6px;padding:8px;cursor:pointer}.category-toggle{border:none;text-align:left;font-weight:700;padding:0}.academic-section .stats-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(94px,1fr));gap:10px}.academic-section .stat-item{text-align:center}.academic-section .stat-num{font-size:1.5rem;font-weight:800;color:var(--accent-gold)}.academic-section .stat-label{font-size:.75rem}.academic-section .pub-item{padding:16px 0;border-bottom:1px solid #E2F1FA}.academic-section .pub-title{font-weight:700}.academic-section .pub-authors,.academic-section .pub-venue{font-size:.9rem;margin-top:5px}.academic-section .pi-name{font-weight:800;color:var(--accent-gold)}.academic-section .badge{display:inline-block;font-size:.65rem;margin-left:6px;padding:3px 6px;background:#E2F1FA;border-radius:4px}.academic-section .btn-read{font-size:.8rem;color:var(--accent-gold);font-weight:700}.academic-section .filter-btn{border:1px solid var(--primary-color);background:var(--bg-color);color:var(--text-color);border-radius:6px;padding:6px 10px;margin:3px;cursor:pointer}.academic-section .filter-btn.active{background:var(--primary-color);color:white}.academic-section .pub-section{margin-top:24px}.academic-section .category-note,.academic-note{font-size:.85rem;line-height:1.5}.academic-section [hidden],[hidden]{display:none!important}.academic-awards{display:grid;gap:10px}.academic-award{display:grid;grid-template-columns:110px 1fr;gap:12px;border-bottom:1px solid #E2F1FA;padding:10px 0}.academic-award time{color:var(--accent-gold);font-weight:700;font-size:.85rem}.academic-award small{display:block;margin-top:4px}.academic-section .news-wrapper{max-height:330px;overflow:auto}@media(max-width:700px){.academic-hero,.academic-two{grid-template-columns:1fr}.academic-hero img{width:170px;justify-self:center}.academic-row{grid-template-columns:100px 1fr}.academic-award{grid-template-columns:90px 1fr}}
+</style></head>
 <body>
     <header>
-        <a href="index.html" class="logo">
-            <span>Clara Lavita</span>
+        <a href="index.html" class="logo"><img src="images/logo.svg" alt="" style="width:36px;height:36px;object-fit:contain;vertical-align:middle"><span>Clara Lavita Angelina</span>
         </a>
         <button class="menu-toggle" aria-label="Toggle navigation" onclick="const n=this.parentElement.querySelector('nav');n.classList.toggle('open');this.classList.toggle('open');">
             <span></span><span></span><span></span>
@@ -164,15 +165,7 @@
         </nav>
     </header>
 
-    <div class="container">
-        <h2 class="section-title">Publications</h2>
-        <p class="intro">
-            Selected research outputs across biomedical imaging, geometric deep learning, and medical image segmentation and classification. For a complete and up-to-date list, see my
-            <a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank">Google Scholar</a> &middot;
-            <a href="https://orcid.org/0000-0002-0375-3759" target="_blank">ORCID</a>.
-        </p>
-
-        <div class="stats-bar">
+    <main class="container"><h2 class="section-title">Publications</h2><p>Research publications across biomedical AI and engineering.</p><div class="stats-bar">
             <div class="stat-item">
                 <div class="stat-num" data-stat="total">0</div>
                 <div class="stat-label">Total</div>
@@ -185,13 +178,10 @@
                 <div class="stat-num" data-stat="conferences">0</div>
                 <div class="stat-label">Conferences</div>
             </div>
-            <div class="stat-item">
-                <div class="stat-num" data-stat="awards">0</div>
-                <div class="stat-label">Award Papers</div>
-            </div>
+            <div class="stat-item"><div class="stat-num" data-stat="awards">0</div><div class="stat-label">Award Papers</div></div><div class="stat-item"><div class="stat-num" data-stat="q1">—</div><div class="stat-label">Verified Q1</div></div><div class="stat-item"><div class="stat-num" data-stat="q2">—</div><div class="stat-label">Verified Q2</div></div><div class="stat-item"><div class="stat-num" data-stat="sinta">—</div><div class="stat-label">Verified SINTA</div></div><div class="stat-item"><div class="stat-num" data-stat="posters">—</div><div class="stat-label">Listed Posters</div></div>
         </div>
 
-        <div class="year-filter">
+        <div class="publication-tools"><label for="pub-search">Search publications</label><input id="pub-search" type="search" placeholder="Title, author, venue or keyword"><button type="button" id="toggle-pubs">Collapse all</button></div><div class="year-filter">
             <span class="filter-label">Filter by year:</span>
             <button class="filter-btn active" data-year="all">All</button>
         </div>
@@ -199,17 +189,19 @@
 
         <!-- =========== JOURNAL ARTICLES =============== -->
         <section class="pub-section">
-        <h3 class="category-title">Journal Articles</h3>
+        <h3 class="category-title"><button type="button" class="category-toggle" aria-expanded="true">Journal Articles <span aria-hidden="true">▾</span></button></h3>
         <p class="category-note">Peer-reviewed journal papers in biomedical imaging and AI.</p>
         <div class="pub-list">
+<div class="pub-item"><div class="pub-content"><div class="pub-title">Adaptive PID control using TSK elliptic fuzzy and static feedforward for observable disturbance rejection in industrial heating ovens<span class="badge badge-journal">JOURNAL</span></div><div class="pub-authors">A. Rospawan, <span class="pi-name">C. L. Angelina</span>, I. M. A. Setiawan, Z. Saputra, Ocsirendi, A. Febriansyah, I. Dwisaputra, D. R. Harahap</div><div class="pub-venue">Journal of Mechatronics, Electrical Power, and Vehicular Technology, vol. 17, no. 1, pp. 194–205, <span class="pub-year">2026</span>.</div></div><div class="pub-actions"><a href="https://doi.org/10.55981/j.mev.2026.1094" class="btn-read" target="_blank" rel="noopener">Read Article &#10148;</a></div></div>
+<div class="pub-item"><div class="pub-content"><div class="pub-title">Adaptive Nonlinear PID Control of DC Motor Position Using a Polynomial Fuzzy Long Short-Term Memory Neural Network<span class="badge badge-journal">JOURNAL</span></div><div class="pub-authors">A. Rospawan, <span class="pi-name">C. L. Angelina</span>, et al.</div><div class="pub-venue">International Journal of Automotive and Mechanical Engineering, vol. 22, no. 3, pp. 12821–12836, <span class="pub-year">2025</span>.</div></div><div class="pub-actions"><a href="https://doi.org/10.15282/ijame.22.3.2025.20.0977" class="btn-read" target="_blank" rel="noopener">Read Article &#10148;</a></div></div>
 
             <div class="pub-item">
                 <div class="pub-content">
                     <div class="pub-title">Mod-SE(2): A Geometric Deep Learning Framework for Brain Tumor Classification and Segmentation in MRI Images<span class="badge badge-journal">JOURNAL</span></div>
-                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, F. R. Xiao, S. Vyas, P.-C. Yang, Y. Luo, and H. T. Chang</div>
+                    <div class="pub-authors"><span class="pi-name">C. L. Angelina</span>, F. R. Xiao, S. Vyas, P.-C. Yang, H. T. Chang, and Y. Luo</div>
                     <div class="pub-venue"><span class="journal-name">Journal of Biomedical Science</span>, vol. 33, Art. 11, <span class="pub-year">2026</span>.</div>
                 </div>
-                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+                <div class="pub-actions"><a href="https://doi.org/10.1186/s12929-025-01213-y" target="_blank" class="btn-read">Read Article &#10148;</a></div>
             </div>
 
             <div class="pub-item">
@@ -245,7 +237,7 @@
                     <div class="pub-authors">T. C. Lee, <span class="pi-name">C. L. Angelina</span>, et al.</div>
                     <div class="pub-venue"><span class="journal-name">Diagnostics</span>, vol. 13, no. 7, Art. 1289, <span class="pub-year">2023</span>.</div>
                 </div>
-                <div class="pub-actions"><a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank" class="btn-read">Read Article &#10148;</a></div>
+                <div class="pub-actions"><a href="https://doi.org/10.3390/diagnostics13071289" target="_blank" class="btn-read">Read Article &#10148;</a></div>
             </div>
 
         </div>
@@ -253,7 +245,7 @@
 
         <!-- =========== CONFERENCE PAPERS & PROCEEDINGS =============== -->
         <section class="pub-section">
-        <h3 class="category-title">Conference Papers &amp; Proceedings</h3>
+        <h3 class="category-title"><button type="button" class="category-toggle" aria-expanded="true">Conference Papers &amp; Proceedings <span aria-hidden="true">▾</span></button></h3>
         <p class="category-note">Peer-reviewed conference and proceedings papers.</p>
         <div class="pub-list">
 
@@ -321,109 +313,19 @@
             </div>
 
         </div>
-        </section>
-
-    </div>
-
-    <footer>
+        </section><p class="academic-note">Counts reflect the records listed here, not database totals. Quartile and SINTA counts remain unreported until year-specific indexing is independently verified. Conference acceptances and presentations without published proceedings are not counted as published articles.</p></main>
+<footer>
         <h3 style="color: #fff; margin-top: 0; font-size: 1.0rem;">Clara Lavita Angelina</h3>
         <div class="footer-links">
             <a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank">Google Scholar</a>
             <a href="https://orcid.org/0000-0002-0375-3759" target="_blank">ORCID</a>
             <a href="https://www.linkedin.com/in/clara-lavita-angelina" target="_blank">LinkedIn</a>
-            <a href="mailto:claralavita52@gmail.com">Email</a>
+            <a href="mailto:clara_lavita_angelina@polman-babel.ac.id">Email</a>
         </div>
         <p style="margin-top: 30px; opacity: 0.6; font-size: 0.8rem;">&copy; 2026 Clara Lavita Angelina. All rights reserved.</p>
     </footer>
 
-    <script>
-        (function () {
-            const items    = document.querySelectorAll('.pub-item');
-            const sections = document.querySelectorAll('.pub-section');
-            const filterContainer = document.querySelector('.year-filter');
-            const counter  = document.getElementById('result-count');
-            const total    = items.length;
-
-            items.forEach(item => {
-                const yearEl = item.querySelector('.pub-year');
-                if (yearEl) {
-                    const match = yearEl.textContent.match(/\b(20\d{2})\b/);
-                    if (match) item.dataset.year = match[1];
-                }
-            });
-
-            sections.forEach(section => {
-                const sectionItems = section.querySelectorAll('.pub-item');
-                const count = sectionItems.length;
-                sectionItems.forEach((item, idx) => {
-                    const titleEl = item.querySelector('.pub-title');
-                    if (!titleEl) return;
-                    const badge = document.createElement('span');
-                    badge.className = 'pub-number';
-                    badge.textContent = '#' + (count - idx);
-                    titleEl.insertBefore(badge, titleEl.firstChild);
-                });
-            });
-
-            const sectionCount = {};
-            sections.forEach(section => {
-                const titleNode = section.querySelector('.category-title');
-                const title = (titleNode ? titleNode.textContent : '').toLowerCase();
-                const n = section.querySelectorAll('.pub-item').length;
-                if      (title.includes('journal article')) sectionCount.journals    = n;
-                else if (title.includes('conference'))       sectionCount.conferences = n;
-            });
-
-            const stats = {
-                total:       total,
-                journals:    sectionCount.journals    || 0,
-                conferences: sectionCount.conferences || 0,
-                awards:      document.querySelectorAll('.badge-award').length
-            };
-            Object.entries(stats).forEach(([key, value]) => {
-                const el = document.querySelector(`[data-stat="${key}"]`);
-                if (el) el.textContent = value;
-            });
-
-            const years = new Set();
-            items.forEach(item => { if (item.dataset.year) years.add(item.dataset.year); });
-            Array.from(years).sort((a, b) => b - a).forEach(year => {
-                const btn = document.createElement('button');
-                btn.className = 'filter-btn';
-                btn.dataset.year = year;
-                btn.textContent = year;
-                filterContainer.appendChild(btn);
-            });
-
-            function applyFilter(year) {
-                let visibleCount = 0;
-                items.forEach(item => {
-                    const show = (year === 'all' || item.dataset.year === year);
-                    item.style.display = show ? '' : 'none';
-                    if (show) visibleCount++;
-                });
-                sections.forEach(section => {
-                    const anyVisible = section.querySelector('.pub-item:not([style*="display: none"])');
-                    section.classList.toggle('is-empty', !anyVisible);
-                });
-                if (year === 'all') {
-                    counter.textContent = `Showing all ${total} publications`;
-                } else {
-                    counter.textContent = `Showing ${visibleCount} publication${visibleCount === 1 ? '' : 's'} from ${year}`;
-                }
-            }
-
-            filterContainer.addEventListener('click', (e) => {
-                const btn = e.target.closest('.filter-btn');
-                if (!btn) return;
-                filterContainer.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                applyFilter(btn.dataset.year);
-            });
-
-            applyFilter('all');
-        })();
-    </script>
+    <script>(function(){const root=document.getElementById('publications')||document.querySelector('.container');if(!root)return;const items=[...root.querySelectorAll('.pub-item')],sections=[...root.querySelectorAll('.pub-section')],filter=root.querySelector('.year-filter'),search=root.querySelector('#pub-search'),result=root.querySelector('#result-count');if(!filter||!search)return;let year='all',collapsed=false;items.forEach(i=>{i.dataset.year=i.querySelector('.pub-year')?.textContent.match(/20\d{2}/)?.[0]||''});const counts={total:items.length,journals:sections.filter(s=>s.querySelector('.category-title').textContent.includes('Journal Articles')).reduce((n,s)=>n+s.querySelectorAll('.pub-item').length,0),conferences:sections.filter(s=>s.querySelector('.category-title').textContent.includes('Conference')).reduce((n,s)=>n+s.querySelectorAll('.pub-item').length,0),awards:items.filter(i=>i.querySelector('.badge-award')).length,posters:sections.filter(s=>s.querySelector('.category-title').textContent.includes('Poster')).reduce((n,s)=>n+s.querySelectorAll('.pub-item').length,0)};Object.entries(counts).forEach(([k,v])=>{const e=root.querySelector('[data-stat="'+k+'"]');if(e)e.textContent=v});[...new Set(items.map(i=>i.dataset.year).filter(Boolean))].sort().reverse().forEach(y=>{const b=document.createElement('button');b.className='filter-btn';b.dataset.year=y;b.textContent=y;filter.append(b)});function apply(){let n=0;items.forEach(i=>{const show=(year==='all'||i.dataset.year===year)&&i.textContent.toLowerCase().includes(search.value.trim().toLowerCase());i.hidden=!show;if(show)n++});sections.forEach(s=>s.hidden=![...s.querySelectorAll('.pub-item')].some(i=>!i.hidden));result.textContent='Showing '+n+' of '+items.length+' listed publications';}filter.addEventListener('click',e=>{const b=e.target.closest('button[data-year]');if(!b)return;year=b.dataset.year;filter.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));apply()});search.addEventListener('input',apply);function setSection(s,c){s.querySelector('.pub-list').hidden=c;s.querySelector('.category-toggle').setAttribute('aria-expanded',String(!c));}sections.forEach(s=>s.querySelector('.category-toggle')?.addEventListener('click',()=>setSection(s,!s.querySelector('.pub-list').hidden)));root.querySelector('#toggle-pubs').addEventListener('click',e=>{collapsed=!collapsed;sections.forEach(s=>setSection(s,collapsed));e.target.textContent=collapsed?'Expand all':'Collapse all'});apply();})();</script>
 
 </body>
 </html>
