@@ -125,11 +125,12 @@
             .award-title { font-size: 1rem; }
         }
     </style>
-</head>
+<style>
+.academic-section{margin:22px 0;scroll-margin-top:90px}.academic-section h2{margin:0 0 18px;color:var(--text-color);font-size:1.35rem}.academic-hero{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:center}.academic-hero img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 36%;border-radius:12px}.academic-hero h1{font-size:2rem;line-height:1.2;margin:0 0 8px}.academic-hero p{line-height:1.65}.academic-headline{color:var(--accent-gold);font-weight:700}.academic-links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.academic-links a,.profile-extra a{color:var(--accent-gold);font-weight:700}.academic-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.academic-row{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--badge-bg,#E2F1FA)}.academic-row>span{color:var(--accent-gold);font-size:.85rem;font-weight:700}.academic-row small{display:block;line-height:1.5;margin-top:4px}.advisor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:14px}.advisor-card{background:var(--bg-color);border:1px solid #E2F1FA;padding:18px 12px;text-align:center;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:7px}.advisor-avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;background:#E2F1FA;display:grid;place-items:center;color:var(--accent-gold);font-weight:700;font-size:1.35rem}.advisor-card a{color:var(--text-color);font-weight:700}.advisor-role{font-size:.78rem;color:var(--accent-gold);font-weight:700}.advisor-card small{line-height:1.5}.profile-extra{margin-top:15px}.publication-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}.publication-tools input{flex:1;min-width:180px;padding:10px;border:1px solid var(--primary-color);border-radius:6px;background:var(--bg-color);color:var(--text-color)}.publication-tools button,.category-toggle{font:inherit;color:var(--accent-gold);background:none;border:1px solid var(--primary-color);border-radius:6px;padding:8px;cursor:pointer}.category-toggle{border:none;text-align:left;font-weight:700;padding:0}.academic-section .stats-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(94px,1fr));gap:10px}.academic-section .stat-item{text-align:center}.academic-section .stat-num{font-size:1.5rem;font-weight:800;color:var(--accent-gold)}.academic-section .stat-label{font-size:.75rem}.academic-section .pub-item{padding:16px 0;border-bottom:1px solid #E2F1FA}.academic-section .pub-title{font-weight:700}.academic-section .pub-authors,.academic-section .pub-venue{font-size:.9rem;margin-top:5px}.academic-section .pi-name{font-weight:800;color:var(--accent-gold)}.academic-section .badge{display:inline-block;font-size:.65rem;margin-left:6px;padding:3px 6px;background:#E2F1FA;border-radius:4px}.academic-section .btn-read{font-size:.8rem;color:var(--accent-gold);font-weight:700}.academic-section .filter-btn{border:1px solid var(--primary-color);background:var(--bg-color);color:var(--text-color);border-radius:6px;padding:6px 10px;margin:3px;cursor:pointer}.academic-section .filter-btn.active{background:var(--primary-color);color:white}.academic-section .pub-section{margin-top:24px}.academic-section .category-note,.academic-note{font-size:.85rem;line-height:1.5}.academic-section [hidden],[hidden]{display:none!important}.academic-awards{display:grid;gap:10px}.academic-award{display:grid;grid-template-columns:110px 1fr;gap:12px;border-bottom:1px solid #E2F1FA;padding:10px 0}.academic-award time{color:var(--accent-gold);font-weight:700;font-size:.85rem}.academic-award small{display:block;margin-top:4px}.academic-section .news-wrapper{max-height:330px;overflow:auto}@media(max-width:700px){.academic-hero,.academic-two{grid-template-columns:1fr}.academic-hero img{width:170px;justify-self:center}.academic-row{grid-template-columns:100px 1fr}.academic-award{grid-template-columns:90px 1fr}}
+</style></head>
 <body>
     <header>
-        <a href="index.html" class="logo">
-            <span>Clara Lavita</span>
+        <a href="index.html" class="logo"><img src="images/logo.svg" alt="" style="width:36px;height:36px;object-fit:contain;vertical-align:middle"><span>Clara Lavita Angelina</span>
         </a>
         <button class="menu-toggle" aria-label="Toggle navigation" onclick="const n=this.parentElement.querySelector('nav');n.classList.toggle('open');this.classList.toggle('open');">
             <span></span><span></span><span></span>
@@ -144,100 +145,14 @@
         </nav>
     </header>
 
-    <div class="container">
-        <h2 class="section-title">Honors &amp; Awards</h2>
-        <p class="section-subtitle">Recognition received for research contributions, best paper and poster awards, and scholastic honors across international conferences and institutions.</p>
-
-        <div class="awards-stats">
-            <div class="stat-item gold">
-                <span class="stat-num">1</span>
-                <span class="stat-label">&#127942; Best Paper</span>
-            </div>
-            <div class="stat-item poster">
-                <span class="stat-num">1</span>
-                <span class="stat-label">&#127942; Best Poster</span>
-            </div>
-            <div class="stat-item bronze">
-                <span class="stat-num">1</span>
-                <span class="stat-label">&#129353; 3rd Place</span>
-            </div>
-            <div class="stat-item recognition">
-                <span class="stat-num">1</span>
-                <span class="stat-label">&#127894; Honor</span>
-            </div>
-        </div>
-
-        <!-- ====================== 2025 ===================== -->
-        <div class="year-divider">
-            <span class="year">2025</span>
-            <span class="line"></span>
-        </div>
-
-        <div class="award-card poster">
-            <div class="award-tier-strip">
-                <span class="tier-emoji">&#127942;</span>
-                <span class="tier-label">Best Poster</span>
-            </div>
-            <div class="award-content">
-                <div class="award-title">Best Student Poster Award</div>
-                <div class="award-venue"><span class="institution">OPTIC 2025</span> &mdash; Optics &amp; Photonics International Conference, Taiwan</div>
-            </div>
-        </div>
-
-        <div class="award-card bronze">
-            <div class="award-tier-strip">
-                <span class="tier-emoji">&#129353;</span>
-                <span class="tier-label">3rd Place</span>
-            </div>
-            <div class="award-content">
-                <div class="award-title">3rd Place Winner</div>
-                <div class="award-venue"><span class="institution">FitiPower AI Green Technology Competition</span></div>
-            </div>
-        </div>
-
-        <!-- ====================== HONORS ===================== -->
-        <div class="year-divider">
-            <span class="year">Honors</span>
-            <span class="line"></span>
-        </div>
-
-        <div class="award-card recognition">
-            <div class="award-tier-strip">
-                <span class="tier-emoji">&#127894;</span>
-                <span class="tier-label">Honorary Member</span>
-            </div>
-            <div class="award-content">
-                <div class="award-title">Phi Tau Phi Scholastic Honorary Member</div>
-                <div class="award-venue"><span class="institution">The Phi Tau Phi Scholastic Honor Society</span> &mdash; recognition for academic excellence</div>
-            </div>
-        </div>
-
-        <!-- ====================== 2021 ===================== -->
-        <div class="year-divider">
-            <span class="year">2021</span>
-            <span class="line"></span>
-        </div>
-
-        <div class="award-card gold">
-            <div class="award-tier-strip">
-                <span class="tier-emoji">&#127942;</span>
-                <span class="tier-label">Best Paper</span>
-            </div>
-            <div class="award-content">
-                <div class="award-title">Best Paper Award</div>
-                <div class="award-venue"><span class="institution">IEEE ECBIOS 2021</span> &mdash; Int. Conf. on Electronics, Communications and Computer Engineering in Biology and Sciences</div>
-            </div>
-        </div>
-
-    </div>
-
-    <footer>
+    <main class="container"><section  class="bento-item academic-section"><h2>Honors &amp; Awards</h2><p><strong>11</strong> listed awards and recognitions</p><div class="academic-awards"><article class="academic-award"><time>2026-10-23</time><div><strong>Excellent Paper Award</strong><small>IET ICETA 2026 — MeshCNN Network for Automatic Laparoscopic Liver Segmentation</small></div></article><article class="academic-award"><time>2026-09-19</time><div><strong>Bronze Award</strong><small>NTU Precision Medicine Demo Day — National Precision Medicine Innovation and Entrepreneurship Competition, ColonoMind</small></div></article><article class="academic-award"><time>2026-07-10</time><div><strong>Honorable Mention Paper Award (佳作論文獎)</strong><small>16th Conference on Network Intelligence and Applications — Geometric Network Based on MeshCNN for Automatic Laparoscopic Liver Segmentation</small></div></article><article class="academic-award"><time>2026-06-01</time><div><strong>Phi Tau Phi Scholastic Honor Society</strong><small>Honorary membership, YunTech chapter (2026)</small></div></article><article class="academic-award"><time>2026</time><div><strong>Second Place Oral Presentation Award</strong><small>TSIBD 2026</small></div></article><article class="academic-award"><time>2026</time><div><strong>Student Conference Support</strong><small>SPIE Photonics West</small></div></article><article class="academic-award"><time>2025</time><div><strong>Best Student Poster Award</strong><small>OPTIC 2025</small></div></article><article class="academic-award"><time>2025</time><div><strong>Top 10 Finalist — 5th Place</strong><small>Indonesia Healthcare Innovation Awards VIII — Health Information Technology Innovation (final score 78.57)</small></div></article><article class="academic-award"><time>2025-06-01</time><div><strong>Phi Tau Phi Scholastic Honor Society</strong><small>Honorary membership, YunTech chapter (2025)</small></div></article><article class="academic-award"><time>2024-11-28</time><div><strong>Third Place</strong><small>Fitipower AI Green Technology Sustainable Innovation Competition</small></div></article><article class="academic-award"><time>2021</time><div><strong>Best Paper Award</strong><small>IEEE ECBIOS 2021</small></div></article></div></section></main>
+<footer>
         <h3 style="color: #fff; margin-top: 0; font-size: 1.0rem;">Clara Lavita Angelina</h3>
         <div class="footer-links">
             <a href="https://scholar.google.co.id/citations?user=XUPXyj0AAAAJ&hl=id" target="_blank">Google Scholar</a>
             <a href="https://orcid.org/0000-0002-0375-3759" target="_blank">ORCID</a>
             <a href="https://www.linkedin.com/in/clara-lavita-angelina" target="_blank">LinkedIn</a>
-            <a href="mailto:claralavita52@gmail.com">Email</a>
+            <a href="mailto:clara_lavita_angelina@polman-babel.ac.id">Email</a>
         </div>
         <p style="margin-top: 30px; opacity: 0.6; font-size: 0.8rem;">&copy; 2026 Clara Lavita Angelina. All rights reserved.</p>
     </footer>
